@@ -1,0 +1,5 @@
+```php
+$someStuff = [
+   "yo" => "hej"
+];
+```
