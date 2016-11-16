@@ -1,39 +1,36 @@
-###Example facade
+###Facade.php
 ```php
-	class ExampleFormGroup extends FormGroup
+	namespace buvnas\core;
+
+	use buvnas\model\meta\FuelLogMetaBox;
+	use buvnas\model\posttypes\DefaultPagePostType;
+	use buvnas\model\posttypes\DefaultPostType;
+	use buvnas\model\posttypes\FuelLogPostType;
+	use buvnas\model\taxonomies\PostTagTaxonomy;
+	use tutomvc\wp\core\facade\Facade;
+	use tutomvc\wp\metabox\MetaBoxModule;
+	use tutomvc\wp\posttype\PostTypeModule;
+	use tutomvc\wp\taxonomy\TaxonomyModule;
+	use tutomvc\wp\theme\posttypes\MarkdownPostType;
+
+	class AppFacade extends Facade
 	{
-		const NAME             = "default";
-		const TEXT             = "text";
-		const EMAIL            = "email";
-		const EMAIL_NAME       = "name";
-		const EMAIL_DOMAIN     = "domain";
-		const EMAIL_TOP_DOMAIN = "top_domain";
+		const KEY = "com.buvnas.wptheme";
 
 		function __construct()
 		{
-			parent::__construct( self::NAME, "Default form group", "Some default form group elements" );
-
-			$this->addFormElement( new FormInput( self::TEXT, "Default text", "Some default text" ) );
-
-			/** @var FormInputGroup $inputGroup */
-			$inputGroup = $this->addFormElement( new FormInputGroup( self::EMAIL, "Input group", "Default input groups" ) );
-			$inputGroup->setValidationMethod( array($this, "validateEmailFormGroup") );
-			$inputGroup->addFormElement( new FormInput( self::EMAIL_NAME, NULL ) )
-			           ->setPlaceholder( "Name" );
-			$inputGroup->addFormElement( new FormInputAddon( "@" ) );
-			$inputGroup->addFormElement( new FormInput( self::EMAIL_DOMAIN, NULL ) )
-			           ->setPlaceholder( "Domain" )
-			           ->setDefaultValue( "gmail" );
-			$inputGroup->addFormElement( new FormInputAddon( ".com" ) );
+			parent::__construct( self::KEY );
 		}
 
-		function validateEmailFormGroup( $formElement, $value )
+		function prepModel()
 		{
-			/** @var FormGroup $formElement */
-			$email = $formElement->findFormElementByName( self::EMAIL_NAME )->getValue() . "@" . $formElement->findFormElementByName( self::EMAIL_DOMAIN )->getValue() . ".com";
-			if ( filter_var( $email, FILTER_VALIDATE_EMAIL ) === FALSE ) return "Not an email.";
-
-			return TRUE;
+			PostTypeModule::add( new DefaultPostType() );
+			PostTypeModule::add( new DefaultPagePostType() );
+			PostTypeModule::add( new FuelLogPostType() );
+			PostTypeModule::add( new MarkdownPostType() );
+			MetaBoxModule::add( new FuelLogMetaBox() );
+			TaxonomyModule::add( new PostTagTaxonomy() );
+			register_nav_menu( "main", "Main menu." );
 		}
 	}
 ```
