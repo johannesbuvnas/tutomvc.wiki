@@ -1,4 +1,24 @@
+###functions.php
+```php
+	namespace tutomvc\wp\theme;
+
+	include 'vendor/autoload.php';
+	\tutomvc\wp\TutoMVC::initialize();
+	\tutomvc\wp\TutoMVC::startup( new \buvnas\core\AppFacade() );
+
+	/**
+	 * @return \buvnas\core\AppFacade
+	 */
+	function getFacade()
+	{
+		return \tutomvc\wp\core\facade\Facade::getInstance( \buvnas\core\AppFacade::KEY );
+	}
+```
+
+---
+
 ###Facade.php
+
 ```php
 	namespace buvnas\core;
 
