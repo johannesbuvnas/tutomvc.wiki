@@ -1,3 +1,4 @@
+###Example facade
 ```php
 	class ExampleFormGroup extends FormGroup
 	{
