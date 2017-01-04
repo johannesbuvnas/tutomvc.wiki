@@ -63,7 +63,8 @@ class AppFacade extends Facade
     
     function prepController()
     {
-        $this->registerCommand("after_switch_theme", new AfterSwitchThemeAction());        // My theme setup action
+        // My theme setup action
+        $this->registerCommand("after_switch_theme", new AfterSwitchThemeAction());        
         $this->registerCommand("the_content", new TheContentFilter());
     }
 }
