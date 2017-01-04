@@ -1,5 +1,3 @@
-![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
-
 Make your custom metaboxes for custom- or native post types.
 
 ##src/php/model/meta/FuelLogMetabox.php
@@ -37,3 +35,5 @@ class FuelLogMetaBox extends MetaBox
 ```php
 MetaBoxModule::add( new FuelLogMetaBox() );
 ```
+
+...and then...
