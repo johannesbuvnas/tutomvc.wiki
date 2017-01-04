@@ -1,3 +1,5 @@
+This is how you would setup your theme folder with Tuto MVC as a framework.
+
 ###functions.php
 ```php
 namespace tutomvc\wp\theme;
