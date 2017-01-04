@@ -21,7 +21,7 @@ function getFacade()
 }
 ```
 
-###Facade.php
+###src/php/Facade.php
 
 ```php
 namespace tutomvc\wp\theme;
