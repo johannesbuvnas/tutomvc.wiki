@@ -34,6 +34,7 @@ use tutomvc\wp\settings\SettingsModule;
 use tutomvc\wp\taxonomy\TaxonomyModule;
 use tutomvc\wp\theme\adminmenu\AppSettingsAdminMenuPage;
 use tutomvc\wp\theme\controller\filters\TheContentFilter;
+use tutomvc\wp\theme\controller\actions\AfterSwitchThemeAction;
 use tutomvc\wp\theme\model\posttypes\FuelLogPostType;
 use tutomvc\wp\theme\model\settings\AppSettings;
 use tutomvc\wp\theme\model\taxonomies\PostTagTaxonomy;
@@ -62,6 +63,7 @@ class AppFacade extends Facade
     
     function prepController()
     {
+        $this->registerCommand("after_switch_theme", new AfterSwitchThemeAction());        // My theme setup action
         $this->registerCommand("the_content", new TheContentFilter());
     }
 }
