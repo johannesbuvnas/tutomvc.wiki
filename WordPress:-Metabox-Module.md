@@ -38,7 +38,7 @@ Register/add your metabox to the MetaBoxModule and it will automatically registe
 MetaBoxModule::add( new FuelLogMetaBox() );
 ```
 
-##Retrieve meta
+##Retrieve all meta
 
 Use WordPress native method or use the MetaBoxModule to retrieve **all** your meta.
 ```php
@@ -70,4 +70,11 @@ Array
         )
 
 )
+```
+
+##Retrieve a single input value from your metabox
+
+Use the MetaBoxModule to retrieve **single input value from your metabox**.
+```php
+MetaBoxModule::getWPPostMetaByName( 18, FuelLogMetaBox::NAME, FuelLogMetaBox::INPUT_LITRES )
 ```
