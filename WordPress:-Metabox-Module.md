@@ -78,3 +78,4 @@ Use the MetaBoxModule to retrieve **single input value from your metabox**.
 ```php
 MetaBoxModule::getWPPostMetaByName( 18, FuelLogMetaBox::NAME, FuelLogMetaBox::INPUT_LITRES )
 ```
+Simply returns a string `36.26`.
