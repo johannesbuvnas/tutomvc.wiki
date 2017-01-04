@@ -1,54 +1,70 @@
 ###functions.php
 ```php
-	namespace tutomvc\wp\theme;
+namespace tutomvc\wp\theme;
+use tutomvc\wp\core\facade\Facade;
+use tutomvc\wp\TutoMVC;
 
-	include 'vendor/autoload.php';
-	\tutomvc\wp\TutoMVC::initialize();
-	\tutomvc\wp\TutoMVC::startup( new \buvnas\core\AppFacade() );
+// Composer
+include 'vendor/autoload.php';
+// Tell the framework to initialize here, in the root of the theme folder
+TutoMVC::initialize();
+// Start our application
+TutoMVC::startup(new AppFacade());
 
-	/**
-	 * @return \buvnas\core\AppFacade
-	 */
-	function getFacade()
-	{
-		return \tutomvc\wp\core\facade\Facade::getInstance( \buvnas\core\AppFacade::KEY );
-	}
+/**
+ * A global method to get our application.
+ * @return \tutomvc\wp\theme\AppFacade
+ */
+function getFacade()
+{
+    return Facade::getInstance(AppFacade::KEY);
+}
 ```
 
 ###Facade.php
 
 ```php
-	namespace buvnas\core;
+namespace tutomvc\wp\theme;
 
-	use buvnas\model\meta\FuelLogMetaBox;
-	use buvnas\model\posttypes\DefaultPagePostType;
-	use buvnas\model\posttypes\DefaultPostType;
-	use buvnas\model\posttypes\FuelLogPostType;
-	use buvnas\model\taxonomies\PostTagTaxonomy;
-	use tutomvc\wp\core\facade\Facade;
-	use tutomvc\wp\metabox\MetaBoxModule;
-	use tutomvc\wp\posttype\PostTypeModule;
-	use tutomvc\wp\taxonomy\TaxonomyModule;
-	use tutomvc\wp\theme\posttypes\MarkdownPostType;
+use tutomvc\wp\adminmenu\AdminMenuModule;
+use tutomvc\wp\core\facade\Facade;
+use tutomvc\wp\metabox\MetaBoxModule;
+use tutomvc\wp\posttype\PostTypeModule;
+use tutomvc\wp\settings\SettingsModule;
+use tutomvc\wp\taxonomy\TaxonomyModule;
+use tutomvc\wp\theme\adminmenu\AppSettingsAdminMenuPage;
+use tutomvc\wp\theme\controller\filters\TheContentFilter;
+use tutomvc\wp\theme\model\posttypes\FuelLogPostType;
+use tutomvc\wp\theme\model\settings\AppSettings;
+use tutomvc\wp\theme\model\taxonomies\PostTagTaxonomy;
 
-	class AppFacade extends Facade
-	{
-		const KEY = "com.buvnas.wptheme";
-
-		function __construct()
-		{
-			parent::__construct( self::KEY );
-		}
-
-		function prepModel()
-		{
-			PostTypeModule::add( new DefaultPostType() );
-			PostTypeModule::add( new DefaultPagePostType() );
-			PostTypeModule::add( new FuelLogPostType() );
-			PostTypeModule::add( new MarkdownPostType() );
-			MetaBoxModule::add( new FuelLogMetaBox() );
-			TaxonomyModule::add( new PostTagTaxonomy() );
-			register_nav_menu( "main", "Main menu." );
-		}
-	}
+class AppFacade extends Facade
+{
+    const KEY = "com.tutomvc.wp.theme";
+    const THEME_FEATURE_FUEL_LOG = "theme_feature_fulltankat";
+    const THEME_FEATURE_MARKDOWN = "theme_feature_markdown";
+    
+    function __construct()
+    {
+        parent::__construct(self::KEY);
+    }
+    
+    function prepModel()
+    {
+        PostTypeModule::add(new FuelLogPostType());
+        MetaBoxModule::add(new FuelLogMetaBox());
+        TaxonomyModule::add(new PostTagTaxonomy());
+        SettingsModule::add(new AppSettings());
+        
+        if (is_admin()) {
+            add_editor_style($this->getURL("dist/main.css"));
+            AdminMenuModule::addPage(new AppSettingsAdminMenuPage());
+        }
+    }
+    
+    function prepController()
+    {
+        $this->registerCommand("the_content", new TheContentFilter());
+    }
+}
 ```
