@@ -41,8 +41,6 @@ use tutomvc\wp\theme\model\taxonomies\PostTagTaxonomy;
 class AppFacade extends Facade
 {
     const KEY = "com.tutomvc.wp.theme";
-    const THEME_FEATURE_FUEL_LOG = "theme_feature_fulltankat";
-    const THEME_FEATURE_MARKDOWN = "theme_feature_markdown";
     
     function __construct()
     {
