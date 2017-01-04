@@ -1,3 +1,5 @@
+![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
+
 Make your custom metaboxes for custom- or native post types.
 
 ##src/php/model/meta/FuelLogMetabox.php
@@ -36,5 +38,6 @@ Register/add your metabox to the MetaBoxModule and it will automatically registe
 MetaBoxModule::add( new FuelLogMetaBox() );
 ```
 
-Result:
-![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
+###Retrieve meta
+
+Use WordPress native method `get_post_meta( $postID, $metaBoxName );`
