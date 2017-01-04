@@ -15,7 +15,7 @@ TutoMVC::initialize();
 TutoMVC::startup(new AppFacade());
 
 /**
- * A global method to get our application.
+ * A global method to easy access our application.
  * @return \tutomvc\wp\theme\AppFacade
  */
 function getFacade()
