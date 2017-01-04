@@ -3,6 +3,7 @@
 Make your custom metaboxes for custom- or native post types.
 
 ###src/php/model/meta/FuelLogMetabox.php
+
 ```php
 namespace tutomvc\wp\theme\model\meta;
 
@@ -34,6 +35,7 @@ class FuelLogMetaBox extends MetaBox
 ```
 
 Register/add your metabox to the MetaBoxModule and it will automatically register it with WordPress hooks etc.
+
 ```php
 MetaBoxModule::add( new FuelLogMetaBox() );
 ```
@@ -41,6 +43,7 @@ MetaBoxModule::add( new FuelLogMetaBox() );
 ##Retrieve all meta
 
 Use WordPress native method or use the MetaBoxModule to retrieve **all** your meta.
+
 ```php
 // Native WordPress method
 get_post_meta( $postID, FuelLogMetaBox::NAME );
@@ -50,6 +53,7 @@ MetaBoxModule::getWPPostMetaByName( $postID, FuelLogMetaBox::NAME );
 ```
 
 Will return nested array:
+
 ```php
 Array
 (
@@ -72,10 +76,12 @@ Array
 )
 ```
 
-##Retrieve a single input value from your metabox
+##Retrieve a single input value
 
 Use the MetaBoxModule to retrieve **single input value from your metabox**.
+
 ```php
 MetaBoxModule::getWPPostMetaByName( 18, FuelLogMetaBox::NAME, FuelLogMetaBox::INPUT_LITRES )
 ```
+
 Simply returns a string `36.26`.
