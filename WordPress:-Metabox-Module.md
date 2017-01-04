@@ -51,4 +51,23 @@ MetaBoxModule::getWPPostMetaByName( $postID, FuelLogMetaBox::NAME );
 
 Will return nested array:
 ```php
+Array
+(
+    [0] => Array
+        (
+            [tacometer] => Array
+                (
+                    [tacometer_begin] => 329424
+                    [-] => 
+                    [tacometer_end] => 329740
+                    [km] => 
+                )
+
+            [litres] => 36.26
+            [price] => 
+            [notes] => - Drove a lot of highway
+- Filled up oil
+        )
+
+)
 ```
