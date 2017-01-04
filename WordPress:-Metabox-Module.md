@@ -2,7 +2,7 @@
 
 Make your custom metaboxes for custom- or native post types.
 
-##src/php/model/meta/FuelLogMetabox.php
+###src/php/model/meta/FuelLogMetabox.php
 ```php
 namespace tutomvc\wp\theme\model\meta;
 
@@ -38,7 +38,7 @@ Register/add your metabox to the MetaBoxModule and it will automatically registe
 MetaBoxModule::add( new FuelLogMetaBox() );
 ```
 
-###Retrieve meta
+##Retrieve meta
 
 Use WordPress native method or use the MetaBoxModule to retrieve your meta anywhere you like.
 ```php
