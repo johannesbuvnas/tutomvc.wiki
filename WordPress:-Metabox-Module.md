@@ -33,7 +33,7 @@ class FuelLogMetaBox extends MetaBox
 }
 ```
 
-...and then in your code:
+...and then, somewhere in your code:
 ```php
 MetaBoxModule::add( new FuelLogMetaBox() );
 ```
