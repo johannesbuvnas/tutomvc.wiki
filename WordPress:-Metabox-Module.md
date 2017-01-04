@@ -1,1 +1,34 @@
 ![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
+
+Make your custom metaboxes for custom- or native post types.
+
+##src/php/model/meta/FuelLogMetabox.php
+```php
+namespace tutomvc\wp\theme\model\meta;
+
+use tutomvc\wp\theme\model\meta\inputs\TacometerFormInputGroup;
+use tutomvc\wp\theme\model\posttypes\FuelLogPostType;
+use tutomvc\core\form\inputs\FormInput;
+use tutomvc\core\form\inputs\TextAreaFormInput;
+use tutomvc\wp\metabox\MetaBox;
+use tutomvc\wp\metabox\MetaBoxModule;
+
+class FuelLogMetaBox extends MetaBox
+{
+    const NAME = "fuel_log_meta";
+    const INPUT_LITRES = "litres";
+    const INPUT_PRICE = "price";
+    const INPUT_NOTES = "notes";
+    
+    function __construct()
+    {
+        parent::__construct(self::NAME, "Log", NULL, FuelLogPostType::NAME, 1, 1, MetaBox::CONTEXT_NORMAL, MetaBox::PRIORITY_HIGH);
+        $this->addFormElement(new TacometerFormInputGroup());
+        /** @var FormInput $litres */
+        $litres = $this->addFormElement(new FormInput(self::INPUT_LITRES, "Tankat, liter", NULL, FormInput::TYPE_NUMBER));
+        $litres->setStep(".01");
+        $this->addFormElement(new FormInput(self::INPUT_PRICE, "SEK / Liter", NULL, FormInput::TYPE_NUMBER));
+        $this->addFormElement(new TextAreaFormInput(self::INPUT_NOTES, "Noteringar"));
+    }
+}
+```
