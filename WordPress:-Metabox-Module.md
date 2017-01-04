@@ -31,7 +31,7 @@ class FuelLogMetaBox extends MetaBox
 }
 ```
 
-...and then, somewhere in your code:
+Register/add your metabox to the MetaBoxModule and it will automatically register it with WordPress hooks etc.
 ```php
 MetaBoxModule::add( new FuelLogMetaBox() );
 ```
