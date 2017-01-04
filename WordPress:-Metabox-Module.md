@@ -40,7 +40,7 @@ MetaBoxModule::add( new FuelLogMetaBox() );
 
 ##Retrieve meta
 
-Use WordPress native method or use the MetaBoxModule to retrieve your meta anywhere you like.
+Use WordPress native method or use the MetaBoxModule to retrieve **all** your meta.
 ```php
 // Native WordPress method
 get_post_meta( $postID, FuelLogMetaBox::NAME );
