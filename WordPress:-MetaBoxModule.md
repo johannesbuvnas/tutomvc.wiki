@@ -8,7 +8,7 @@ Besides - whenever I moved my theme to a new WordPress installation - my metabox
 
 **This module will help you develop your own metaboxes and make sure they stay a part of your theme.**
 
-Start by creating your own class that extends the `MetaBox` class.
+Start by creating your own class that extends the [MetaBox-class](http://api.tutomvc.com/class-tutomvc.wp.metabox.MetaBox.html).
 
 ###src/php/model/meta/FuelLogMetabox.php
 
