@@ -8,7 +8,11 @@ The plugins I found had well developed interfaces for creating metaboxes through
 
 Besides - whenever I moved my theme to a new WordPress installation - my metaboxes would never follow because they were setup by the settings page and not in the theme code.
 
+**This module will help you develop your own metaboxes and make sure they stay a part of your theme.**
+
 ###src/php/model/meta/FuelLogMetabox.php
+
+Start by creating your own class that extends the MetaBox class.
 
 ```php
 namespace tutomvc\wp\theme\model\meta;
