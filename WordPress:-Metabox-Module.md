@@ -1,4 +1,4 @@
-###Make your custom metaboxes for custom- or native post types.
+###Make your custom metaboxes for custom- or native post types
 
 ![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
 
