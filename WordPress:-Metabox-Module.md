@@ -51,7 +51,8 @@ class FuelLogMetaBox extends MetaBox
 Register/add your metabox to the MetaBoxModule and it will automatically register it with WordPress hooks etc.
 
 ```php
-MetaBoxModule::add( new FuelLogMetaBox() );
+use tutomvc\wp\metabox\MetaBoxModule;
+MetaBoxModule::add(new FuelLogMetaBox());
 ```
 
 ##Retrieve all meta
