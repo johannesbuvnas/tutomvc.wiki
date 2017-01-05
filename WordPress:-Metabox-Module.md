@@ -50,6 +50,7 @@ Register/add your metabox to the MetaBoxModule and it will automatically registe
 
 ```php
 use tutomvc\wp\metabox\MetaBoxModule;
+
 MetaBoxModule::add(new FuelLogMetaBox());
 ```
 
@@ -62,6 +63,8 @@ Now it will show up when editing my fuel log:
 Use WordPress native method or use the MetaBoxModule to retrieve **all** your meta.
 
 ```php
+use tutomvc\wp\metabox\MetaBoxModule;
+
 // Native WordPress method
 get_post_meta( $postID, FuelLogMetaBox::NAME );
 
@@ -98,6 +101,8 @@ Array
 Use the MetaBoxModule to retrieve **single input value from your metabox**.
 
 ```php
+use tutomvc\wp\metabox\MetaBoxModule;
+
 MetaBoxModule::getWPPostMetaByName( $postID, FuelLogMetaBox::NAME, FuelLogMetaBox::INPUT_LITRES )
 ```
 
