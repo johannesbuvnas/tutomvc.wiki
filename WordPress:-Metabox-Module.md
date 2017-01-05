@@ -10,9 +10,9 @@ Besides - whenever I moved my theme to a new WordPress installation - my metabox
 
 **This module will help you develop your own metaboxes and make sure they stay a part of your theme.**
 
-###src/php/model/meta/FuelLogMetabox.php
-
 Start by creating your own class that extends the `MetaBox` class.
+
+###src/php/model/meta/FuelLogMetabox.php
 
 In this example I've created a `FuelLogMetaBox` that will show in my custom post type `FuelLogPostType`.
 
