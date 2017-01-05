@@ -2,11 +2,13 @@
 
 One of the first plugins I ever needed to install when I started develop my own WordPress themes was a plugin for adding metaboxes to post types.
 
-The plugins I found had well developed interfaces for creating metaboxes through the admin settings page - but had very poor API structure for handling my metaboxes in my code.
+The plugins I found had well developed interfaces for creating metaboxes through the admin settings page - but had very poor API structure, if any, for handling my metaboxes in my code.
+
+Other plugins have somewhat an API but you'll have to setup and define your meta boxes through arrays.. Which sucks in my opinion. I much rather code my meta boxes in a object oriented manner.
 
 Besides - whenever I moved my theme to a new WordPress installation - my metaboxes would never follow because they were setup by the settings page and not in the theme code.
 
-**This module will help you develop your own metaboxes and make sure they stay a part of your theme.**
+**This module will help you develop your own metaboxes and make sure they stay a part of your theme code.**
 
 Start by creating your own class that extends the [MetaBox-class](http://api.tutomvc.com/class-tutomvc.wp.metabox.MetaBox.html).
 
