@@ -12,7 +12,11 @@ Besides - whenever I moved my theme to a new WordPress installation - my metabox
 
 ###src/php/model/meta/FuelLogMetabox.php
 
-Start by creating your own class that extends the MetaBox class.
+Start by creating your own class that extends the `MetaBox` class.
+
+In this example I've created a `FuelLogMetaBox` that will show in my custom post type `FuelLogPostType`.
+
+*It's a log I keep whenever I fuel my car to calculate fuel economy :)*
 
 ```php
 namespace tutomvc\wp\theme\model\meta;
@@ -62,7 +66,7 @@ get_post_meta( $postID, FuelLogMetaBox::NAME );
 MetaBoxModule::getWPPostMetaByName( $postID, FuelLogMetaBox::NAME );
 ```
 
-Will return nested array:
+Both will return the same nested array:
 
 ```php
 Array
