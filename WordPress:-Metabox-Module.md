@@ -2,6 +2,12 @@
 
 Make your custom metaboxes for custom- or native post types.
 
+One of the first plugins I ever needed to install when I started develop my own WordPress themes was a plugin for adding metaboxes to post types.
+
+The plugins I found had well developed interfaces for creating metaboxes through the admin settings page - but had very poor API structure for handling my metaboxes in my code.
+
+Besides - whenever I moved my theme to a new WordPress installation - my metaboxes would never follow because they were setup by the settings page and not in the theme code.
+
 ###src/php/model/meta/FuelLogMetabox.php
 
 ```php
