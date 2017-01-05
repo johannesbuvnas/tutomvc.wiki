@@ -1,6 +1,6 @@
-![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
+###Make your custom metaboxes for custom- or native post types.
 
-Make your custom metaboxes for custom- or native post types.
+![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
 
 One of the first plugins I ever needed to install when I started develop my own WordPress themes was a plugin for adding metaboxes to post types.
 
