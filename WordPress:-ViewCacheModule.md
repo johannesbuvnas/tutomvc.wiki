@@ -1,0 +1,1 @@
+## Store segments of your pages HTML
