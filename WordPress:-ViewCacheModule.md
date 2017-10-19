@@ -15,6 +15,14 @@ function prepModel()
 	$this->registerModule( new \tutomvc\wp\viewcache\ViewCacheFacade() );
 }
 ```
+
+### Rendering
+All the view components you render through the ViewCacheFacade will check the cache for a cached version.
+
+```php
+\tutomvc\wp\viewcache\ViewCacheModule::render( "template_parts/my-view-component" );
+```
+
 ### Clearing cache
 You can only clear cache programmatically.
 
