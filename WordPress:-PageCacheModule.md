@@ -2,10 +2,13 @@
 
 Fast page speed is key for good ranking on search engines. If you're site doesn't require to do queries on every page load - this is perfect for optimize your speed.
 
-### Activating
+### Activating in the code
 Activate the module from your main facade. Preferably when preparing models.
 ```php
 use tutomvc\wp\pagecache\PageCacheModule;
 
 $this->registerModule( new PageCacheFacade() );
 ```
+
+### Activating in the WP admin panel
+Visit your Settings -> Page Cache and follow the instructions.
