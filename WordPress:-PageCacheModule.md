@@ -5,5 +5,7 @@ Fast page speed is key for good ranking on search engines. If you're site doesn'
 **Activate**
 Activate the module from your main facade. Preferably when preparing models.
 ```php
+use tutomvc\wp\pagecache\PageCacheModule;
+
 $this->registerModule( new PageCacheFacade() );
 ```
