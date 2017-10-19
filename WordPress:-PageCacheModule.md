@@ -1,1 +1,9 @@
 ### Store whole pages as HTML for faster page speed
+
+Fast page speed is key for good ranking on search engines. If you're site doesn't require to do queries on every page load - this is perfect for optimize your speed.
+
+**Activate**
+Activate the module from your main facade. Preferably when preparing models.
+```php
+$this->registerModule( new PageCacheFacade() );
+```
