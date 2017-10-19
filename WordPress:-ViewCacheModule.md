@@ -1,1 +1,1 @@
-### Store segments of your page
+### Store segments of your page as HTML for faster page speed
