@@ -14,3 +14,14 @@ $this->registerModule( new PageCacheFacade() );
 Visit your Settings -> Page Cache and follow the instructions.
 
 ![Page Cache settings](http://tutomvc.com/wp-content/uploads/2017/10/screencapture-tutomvc-dev-wp-admin-options-general-php-1508398241952.png)
+
+### Clearing cache
+You can clear cache manually from the settings in WP admin or you can do it programmatically.
+Example: A good time to clear page cache would be when you change and save a post.
+```php
+function wp_save_post()
+{
+use tutomvc\wp\pagecache\PageCacheModule;
+PageCacheModule::clearAll();
+}
+```
