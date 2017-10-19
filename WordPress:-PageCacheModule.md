@@ -12,3 +12,5 @@ $this->registerModule( new PageCacheFacade() );
 
 ### Activating in the WP admin panel
 Visit your Settings -> Page Cache and follow the instructions.
+
+![Page Cache settings](http://tutomvc.com/wp-content/uploads/2017/10/screencapture-tutomvc-dev-wp-admin-options-general-php-1508398241952.png)
