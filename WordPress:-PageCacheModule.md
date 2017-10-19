@@ -1,1 +1,1 @@
-### Cache whole pages for faster page speed
+### Store whole pages as HTML for faster page speed
