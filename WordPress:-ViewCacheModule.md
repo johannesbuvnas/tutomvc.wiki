@@ -12,6 +12,6 @@ function prepModel()
 	$this->setCacheDriver( new \tutomvc\wp\core\model\cache\LocalStorageCacheDriver() );
 
 	// Activating ViewCacheModule
-	$this->registerModule( new \tutomvc\wp\viewcacheViewCacheFacade() );
+	$this->registerModule( new \tutomvc\wp\viewcache\ViewCacheFacade() );
 }
 ```
