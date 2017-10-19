@@ -9,7 +9,7 @@ The ViewCacheModule needs to be registered as a module in your main facade and i
 function prepModel()
 {
 	// Activating a cache driver
-	$this->setCacheDriver( new \tutomvc\wp\core\model\cacheLocalStorageCacheDriver() );
+	$this->setCacheDriver( new \tutomvc\wp\core\model\cache\LocalStorageCacheDriver() );
 
 	// Activating ViewCacheModule
 	$this->registerModule( new \tutomvc\wp\viewcacheViewCacheFacade() );
