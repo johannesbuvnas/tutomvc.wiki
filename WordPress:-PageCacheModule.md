@@ -23,7 +23,6 @@ add_action("save_post", "wp_save_post");
 
 function wp_save_post()
 {
-    use tutomvc\wp\pagecache\PageCacheModule;
-    PageCacheModule::clearAll();
+    \tutomvc\wp\pagecache\PageCacheModule::clearAll();
 }
 ```
