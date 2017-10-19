@@ -15,3 +15,16 @@ function prepModel()
 	$this->registerModule( new \tutomvc\wp\viewcache\ViewCacheFacade() );
 }
 ```
+### Clearing cache
+You can only clear cache programmatically.
+
+Example: A good time to clear page cache would be when you change and save a post.
+Just make sure the module has been registered before you call this method.
+```php
+add_action("save_post", "wp_save_post");
+
+function wp_save_post()
+{
+    \tutomvc\wp\viewcache\ViewCacheModule::clearAll();
+}
+```
