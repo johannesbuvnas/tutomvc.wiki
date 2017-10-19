@@ -20,7 +20,7 @@ function prepModel()
 All the view components you render through the ViewCacheFacade will check the cache for a cached version.
 
 ```php
-\tutomvc\wp\viewcache\ViewCacheModule::render( "template_parts/my-view-component" );
+\tutomvc\wp\viewcache\ViewCacheModule::render( "template_parts/content" );
 ```
 
 ### Clearing cache
