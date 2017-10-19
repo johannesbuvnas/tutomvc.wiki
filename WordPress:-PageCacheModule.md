@@ -17,6 +17,7 @@ Visit your Settings -> Page Cache and follow the instructions.
 
 ### Clearing cache
 You can clear cache manually from the settings in WP admin or you can do it programmatically.
+
 Example: A good time to clear page cache would be when you change and save a post.
 ```php
 add_action("save_post", "wp_save_post");
