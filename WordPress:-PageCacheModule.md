@@ -1,1 +1,1 @@
-asfasf
+### Cache whole pages for faster page speed
