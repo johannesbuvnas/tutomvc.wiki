@@ -1,4 +1,4 @@
-### Store segments of your page as HTML for faster page speed
+### Store segments of your page for faster page speed
 
 Maybe you don't need to cache the whole page - then this module is perfect.
 Unlike the PageCacheModule this module only stores separate view components.
