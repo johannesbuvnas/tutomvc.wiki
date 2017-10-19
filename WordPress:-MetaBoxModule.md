@@ -1,4 +1,4 @@
-###Make custom metaboxes for custom- or native post types
+### Make custom metaboxes for custom- or native post types
 
 One of the first plugins I ever needed to install when I started develop my own WordPress themes was a plugin for adding metaboxes to post types.
 
@@ -10,7 +10,7 @@ Besides - whenever I moved my theme to a new WordPress installation - my metabox
 
 Start by creating your own class that extends the [MetaBox-class](http://api.tutomvc.com/class-tutomvc.wp.metabox.MetaBox.html).
 
-###src/php/model/meta/FuelLogMetabox.php
+### src/php/model/meta/FuelLogMetabox.php
 
 In this example I've created a `FuelLogMetaBox` that will show in my custom post type `FuelLogPostType`.
 
@@ -58,7 +58,7 @@ Now it will show up when editing my fuel log:
 
 ![Metabox](http://tutomvc.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-04-at-13.26.18.png)
 
-##Retrieve all meta
+## Retrieve all meta
 
 Use WordPress native method or use the MetaBoxModule to retrieve **all** your meta.
 
@@ -96,7 +96,7 @@ Array
 )
 ```
 
-##Retrieve a single input value
+## Retrieve a single input value
 
 Use the MetaBoxModule to retrieve **single input value from your metabox**.
 
