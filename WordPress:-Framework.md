@@ -1,6 +1,6 @@
 This is how you would setup your theme folder with Tuto MVC as a framework.
 
-###functions.php
+### functions.php
 Keep the functions-file clean, setup your hooks and logic in your application facade.
 
 ```php
@@ -25,7 +25,7 @@ function getFacade()
 }
 ```
 
-###src/php/AppFacade.php
+### src/php/AppFacade.php
 
 ```php
 namespace tutomvc\wp\theme;
