@@ -6,6 +6,8 @@ You can parse the `$_POST` and then validate, manipulate or render it again with
 
 ### Example
 
+![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
+
 ```html
  <form method="POST">
     <?php
@@ -16,11 +18,7 @@ You can parse the `$_POST` and then validate, manipulate or render it again with
 </form>
 ```
 
-![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
-
 Here is an example of creating the above small example.
-
-First thing first: Our PHP class.
 
 This class contains all data manipulation, validation and HTML.
 
