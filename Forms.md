@@ -28,8 +28,11 @@ Following code will output a fully functional little form.
 ```
 
 ![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
+![Example FormGroup input](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.05.21.png)
+![Example FormGroup error](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.05.56.png)
+![Example FormGroup success](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.07.23.png)
 
-This class contains all data manipulation, validation and HTML.
+**MyFormGroup class**
 
 ```php
 	use tutomvc\core\form\groups\FormGroup;
