@@ -113,6 +113,8 @@ Following code will output a fully functional little form.
 
 **Value map**
 
+Returns a map with the name as key and the element name as value.
+
 ```php
 $formGroup->getValueMapAt();
 ```
@@ -133,6 +135,8 @@ Array
 ```
 
 **Flat value map**
+
+Returns a flat map where the key equals the element name and the corresponding value.
 
 ```php
 $formGroup->getFlatValue();
