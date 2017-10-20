@@ -3,3 +3,58 @@
 This library started because I wanted a easier way to handle `<form></form>` and it's data.
 
 You can parse the `$_POST` and then validate, manipulate or render it again with or without error messages.
+
+### Example
+![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
+
+Here is an example of creating the above. First we create our FormGroup-class.
+
+```php
+use tutomvc\core\form\groups\FormGroup;
+	use tutomvc\core\form\groups\FormInputGroup;
+	use tutomvc\core\form\inputs\FormInput;
+	use tutomvc\core\form\inputs\FormInputAddon;
+	use tutomvc\wp\adminmenu\model\AdminMenuPage;
+	use tutomvc\wp\theme\ExampleFormGroup;
+
+	class MyFormGroup extends FormGroup
+	{
+		const NAME               = "my_form_group";
+		const INPUT_TEXT         = "text";
+		const GROUP_EMAIL        = "email";
+		const GROUP_EMAIL_NAME   = "email_name";
+		const GROUP_EMAIL_DOMAIN = "email_domain";
+		const GROUP_EMAIL_TLD    = "email_tld";
+
+		function __construct()
+		{
+			parent::__construct( self::NAME, "My form group", "Here I could explain this a bit more." );
+
+			$this->addFormElement( new FormInput( self::INPUT_TEXT, "Default text", "Type something fancy! This field won't be validated." ) );
+
+			/** @var FormInputGroup $inputGroup */
+			$inputGroup = $this->addFormElement( new FormInputGroup( self::GROUP_EMAIL, "Email", "Must be a valid email address." ) );
+			// Set a method that validates the data
+			$inputGroup->setValidationMethod( array($this, "validateEmailFormGroup") );
+			$inputGroup->addFormElement( new FormInput( self::GROUP_EMAIL_NAME, NULL ) )
+			           ->setPlaceholder( "Name" );
+			$inputGroup->addFormElement( new FormInputAddon( "@" ) );
+			$inputGroup->addFormElement( new FormInput( self::GROUP_EMAIL_DOMAIN, NULL ) )
+			           ->setPlaceholder( "Domain" )
+			           ->setDefaultValue( "gmail" );
+			$inputGroup->addFormElement( new FormInputAddon( "." ) );
+			$inputGroup->addFormElement( new FormInput( self::GROUP_EMAIL_TLD, NULL ) )
+			           ->setPlaceholder( "TLD" )
+			           ->setDefaultValue( "com" );
+		}
+
+		function validateEmailFormGroup( $formElement, $value )
+		{
+			/** @var FormGroup $formElement */
+			$email = $formElement->findFormElementByName( self::GROUP_EMAIL_NAME )->getValue() . "@" . $formElement->findFormElementByName( self::GROUP_EMAIL_DOMAIN )->getValue() . "." . $formElement->findFormElementByName( self::GROUP_EMAIL_TLD )->getValue();
+			if ( filter_var( $email, FILTER_VALIDATE_EMAIL ) === FALSE ) return "Not an email.";
+
+			return TRUE;
+		}
+	}
+```
