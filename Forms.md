@@ -12,6 +12,15 @@ You can parse the `$_POST` and then validate, manipulate or render it again with
 <form method="POST">
     <?php
         $formGroup = new MyFormGroup();
+        if ( !empty( $_POST ) )
+        {
+            $formGroup->parse( $_POST );
+            $formGroup->validate();
+            if ( !$formGroup->hasError() )
+            {
+                echo '<div class="alert alert-success" role="alert">Everything is OK!</div>';
+            }
+        }
         echo $formGroup->getElement();
     ?>
     <button class="btn btn-primary" type="submit">Submit</button>
