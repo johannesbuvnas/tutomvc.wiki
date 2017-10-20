@@ -4,6 +4,7 @@ Fast page speed is key for good ranking on search engines. If you're site doesn'
 
 ### Activating in the code
 Activate the module from your main facade. Preferably when preparing models.
+
 ```php
 \tutomvc\wp\pagecache\PageCacheModule::activate();
 ```
@@ -17,6 +18,7 @@ Visit your Settings -> Page Cache and follow the instructions.
 You can clear cache manually from the settings in WP admin or you can do it programmatically.
 
 Example: A good time to clear page cache would be when you change and save a post.
+
 ```php
 add_action("save_post", "wp_save_post");
 
