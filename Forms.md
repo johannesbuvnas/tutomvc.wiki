@@ -109,11 +109,11 @@ Following code will output a fully functional little form.
 
 **What more can we do with the data?**
 
+**Flat value map**
+
 ```php
 $formGroup->getFlatValue();
 ```
-
-Outputs:
 
 ```
 Array
