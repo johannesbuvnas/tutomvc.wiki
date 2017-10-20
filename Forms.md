@@ -113,11 +113,11 @@ Following code will output a fully functional little form.
 
 **Value map**
 
-Returns a nested map with the name as key and the element name as value.
-
 ```php
 $formGroup->getValueMapAt();
 ```
+
+Returns a nested map with the name as key and the element name as value.
 
 ```
 Array
@@ -136,11 +136,11 @@ Array
 
 **Flat value map**
 
-Returns a non-nested map where the key equals the element name and the corresponding value. This data is supereasy to insert into a metadata MySQL table.
-
 ```php
 $formGroup->getFlatValue();
 ```
+
+Returns a non-nested map where the key equals the element name and the corresponding value. This data is supereasy to insert into a metadata MySQL table.
 
 ```
 Array
