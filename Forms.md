@@ -12,6 +12,7 @@ Following code will output a fully functional little form.
 <form method="POST">
     <?php
         $formGroup = new MyFormGroup();
+
         if ( !empty( $_POST ) )
         {
             $formGroup->parse( $_POST );
@@ -21,6 +22,7 @@ Following code will output a fully functional little form.
                 echo '<div class="alert alert-success" role="alert">Everything is OK!</div>';
             }
         }
+
         echo $formGroup->getElement();
     ?>
     <button class="btn btn-primary" type="submit">Submit</button>
