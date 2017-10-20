@@ -45,9 +45,14 @@ class MyFormGroup extends FormGroup {
 
     function validateEmailFormGroup($formElement, $value) {
         /** @var FormGroup $formElement */
-        $email = $formElement - > findFormElementByName(self::GROUP_EMAIL_NAME) - > getValue().
-        "@".$formElement - > findFormElementByName(self::GROUP_EMAIL_DOMAIN) - > getValue().
-        ".".$formElement - > findFormElementByName(self::GROUP_EMAIL_TLD) - > getValue();
+        $email = $formElement - > findFormElementByName(self::GROUP_EMAIL_NAME) - > getValue();
+        $email = $email.
+        "@";
+        $email = $email.$formElement - > findFormElementByName(self::GROUP_EMAIL_DOMAIN) - > getValue();
+        $email = $email.
+        ".";
+        $email = $email.$formElement - > findFormElementByName(self::GROUP_EMAIL_TLD) - > getValue();
+
         if (filter_var($email, FILTER_VALIDATE_EMAIL) === FALSE) return "Not an email.";
 
         return TRUE;
