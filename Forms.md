@@ -111,30 +111,7 @@ Following code will output a fully functional little form.
 
 **What more can we do with the data?**
 
-**Value map**
-
-```php
-$formGroup->getValueMapAt();
-```
-
-Returns a nested map with the name as key and the element name as value.
-
-```
-Array
-(
-    [text] => my_form_group[text]
-    [email] => Array
-        (
-            [email_name] => my_form_group[email][email_name]
-            [@] => my_form_group[email][@]
-            [email_domain] => my_form_group[email][email_domain]
-            [.] => my_form_group[email][.]
-            [email_tld] => my_form_group[email][email_tld]
-        )
-)
-```
-
-**Flat value map**
+**Generate a flat value map**
 
 ```php
 $formGroup->getFlatValue();
@@ -154,7 +131,7 @@ Array
 )
 ```
 
-**Manipulate the data**
+**Manipulating the data**
 
 ```php
 $formGroup->findFormElementByName( "text" )->setValue( "Changed to my own fancy text" );
@@ -174,5 +151,28 @@ Array
             [email_tld] => com
         )
 
+)
+```
+
+**Generate element name map**
+
+```php
+$formGroup->getValueMapAt();
+```
+
+Returns a nested map with the name as key and the element name as value.
+
+```
+Array
+(
+    [text] => my_form_group[text]
+    [email] => Array
+        (
+            [email_name] => my_form_group[email][email_name]
+            [@] => my_form_group[email][@]
+            [email_domain] => my_form_group[email][email_domain]
+            [.] => my_form_group[email][.]
+            [email_tld] => my_form_group[email][email_tld]
+        )
 )
 ```
