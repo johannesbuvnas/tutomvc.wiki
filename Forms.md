@@ -111,7 +111,7 @@ Following code will output a fully functional little form.
 
 ### What more can we do with the data?
 
-**Generate a flat value map**
+### Generate a flat value map
 
 ```php
 $formGroup->getFlatValue();
@@ -131,7 +131,7 @@ Array
 )
 ```
 
-**Manipulating the data**
+### Manipulating the data
 
 ```php
 // Either this way
@@ -146,7 +146,7 @@ $formGroup->render();
 
 ![Example FormGroup manipulation](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-15.11.20.png)
 
-**Generate element name map**
+### Generate element name map
 
 ```php
 $formGroup->getValueMapAt();
