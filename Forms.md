@@ -30,7 +30,7 @@ This class contains all data manipulation, validation and HTML.
 	use tutomvc\core\form\inputs\FormInput;
 	use tutomvc\core\form\inputs\FormInputAddon;
 
-class MyFormGroup extends FormGroup
+	class MyFormGroup extends FormGroup
 	{
 		const NAME               = "my_form_group";
 		const INPUT_TEXT         = "text";
