@@ -67,13 +67,15 @@ use tutomvc\core\form\groups\FormGroup;
 		}
 	}
 ```
+
 Now we can simply
+
 ```
  <form method="POST">
-					<?php
-						$formGroup = new MyFormGroup();
-						echo $formGroup->getElement();
-					?>
-                    <button class="btn btn-primary" type="submit">Submit</button>
-                </form>
+    <?php
+        $formGroup = new MyFormGroup();
+        echo $formGroup->getElement();
+    ?>
+    <button class="btn btn-primary" type="submit">Submit</button>
+</form>
 ```
