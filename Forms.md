@@ -25,6 +25,11 @@ First thing first: Our PHP class.
 This class contains all data manipulation, validation and HTML.
 
 ```php
+	use tutomvc\core\form\groups\FormGroup;
+	use tutomvc\core\form\groups\FormInputGroup;
+	use tutomvc\core\form\inputs\FormInput;
+	use tutomvc\core\form\inputs\FormInputAddon;
+
 class MyFormGroup extends FormGroup
 	{
 		const NAME               = "my_form_group";
