@@ -18,8 +18,6 @@ You can parse the `$_POST` and then validate, manipulate or render it again with
 </form>
 ```
 
-Here is an example of creating the above small example.
-
 This class contains all data manipulation, validation and HTML.
 
 ```php
