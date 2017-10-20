@@ -9,7 +9,9 @@ You can parse the `$_POST` and then validate, manipulate or render it again with
 
 Here is an example of creating the above small example.
 
-First thing first: Our PHP class
+First thing first: Our PHP class.
+
+This class contains all data manipulation, validation and HTML.
 
 ```php
 use tutomvc\core\form\groups\FormGroup;
@@ -64,4 +66,14 @@ use tutomvc\core\form\groups\FormGroup;
 			return TRUE;
 		}
 	}
+```
+Now we can simply
+```
+ <form method="POST">
+					<?php
+						$formGroup = new MyFormGroup();
+						echo $formGroup->getElement();
+					?>
+                    <button class="btn btn-primary" type="submit">Submit</button>
+                </form>
 ```
