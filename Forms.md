@@ -140,24 +140,11 @@ $formGroup->findFormElementByName( "text" )->setValue( "Changed to my own fancy 
 // Or we can find what we want to manipulate by the full element name
 $formGroup->findFormElementByElementName( "my_form_group[text]" )->setValue( "Changed to my own fancy text" );
 
-$formGroup->getValue();
+// Now we can do what we want
+$formGroup->render();
 ```
 
-```
-Array
-(
-    [text] => Changed to my own fancy text
-    [email] => Array
-        (
-            [email_name] => testing
-            [@] => 
-            [email_domain] => gmail
-            [.] => 
-            [email_tld] => com
-        )
-
-)
-```
+![Example FormGroup manipulation](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-15.11.20.png)
 
 **Generate element name map**
 
