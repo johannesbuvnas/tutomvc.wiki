@@ -117,7 +117,7 @@ Following code will output a fully functional little form.
 $formGroup->getFlatValue();
 ```
 
-Returns a non-nested map where the key equals the element name and the corresponding value. This data is supereasy to insert into a metadata MySQL table.
+Returns a non-nested map where the key equals the element name and the corresponding value. This data is supereasy to loop and insert into a metadata MySQL table.
 
 ```
 Array
@@ -133,6 +133,10 @@ Array
 
 ### Manipulating the data
 
+Maybe you saved the form data to your database and now you want to fetch the data and display it.
+
+This is how you would manipulate the form data.
+
 ```php
 // Either this way
 $formGroup->findFormElementByName( "text" )->setValue( "Changed to my own fancy text" );
@@ -140,8 +144,13 @@ $formGroup->findFormElementByName( "text" )->setValue( "Changed to my own fancy 
 // Or we can find what we want to manipulate by the full element name
 $formGroup->findFormElementByElementName( "my_form_group[text]" )->setValue( "Changed to my own fancy text" );
 
+// Or set all the data at once
+$formGroup->setValue(array(
+    "text" => "Changed to my own fancy text"
+));
+
 // Now we can do what we want
-$formGroup->render();
+echo $formGroup->getElement();
 ```
 
 ![Example FormGroup manipulation](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-15.11.20.png)
