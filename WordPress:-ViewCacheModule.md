@@ -5,6 +5,7 @@ Unlike the PageCacheModule this module only stores separate view components.
 
 ### Activating
 The ViewCacheModule needs to be registered as a module in your main facade and it is dependant that you have a cache driver. You can use the default local storage cache driver.
+
 ```php
 function prepModel()
 {
@@ -28,6 +29,7 @@ You can only clear cache programmatically.
 
 Example: A good time to clear page cache would be when you change and save a post.
 Just make sure the module has been registered before you call this method.
+
 ```php
 add_action("save_post", "wp_save_post");
 
