@@ -134,9 +134,12 @@ Array
 **Manipulating the data**
 
 ```php
+// Either this way
 $formGroup->findFormElementByName( "text" )->setValue( "Changed to my own fancy text" );
+
 // Or we can find what we want to manipulate by the full element name
 $formGroup->findFormElementByElementName( "my_form_group[text]" )->setValue( "Changed to my own fancy text" );
+
 $formGroup->getValue();
 ```
 
