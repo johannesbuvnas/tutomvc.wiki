@@ -136,7 +136,7 @@ Array
 
 **Flat value map**
 
-Returns a flat map where the key equals the element name and the corresponding value.
+Returns a flat map where the key equals the element name and the corresponding value. This data is supereasy to insert into a metadata MySQL table.
 
 ```php
 $formGroup->getFlatValue();
