@@ -135,7 +135,7 @@ Array
 
 Maybe you saved the form data to your database and now you want to fetch the data and display it.
 
-This is how you would manipulate the form data.
+This is how you would manipulate the form before displaying it.
 
 ```php
 // Either this way
