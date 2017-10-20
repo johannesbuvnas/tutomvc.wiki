@@ -7,7 +7,9 @@ You can parse the `$_POST` and then validate, manipulate or render it again with
 ### Example
 ![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
 
-Here is an example of creating the above. First we create our FormGroup-class.
+Here is an example of creating the above.
+
+First thing first: Our PHP class
 
 ```php
     use tutomvc\core\form\groups\FormGroup;
