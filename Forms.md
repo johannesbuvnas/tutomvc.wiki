@@ -1,1 +1,1 @@
-### Build your forms as PHP objects for easier data handling
+### Build your forms as PHP objects for easier data handling and auto render
