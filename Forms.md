@@ -28,11 +28,17 @@ Following code will output a fully functional little form.
 ```
 
 ![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
+
 **.. we put something in and hit submit..**
+
 ![Example FormGroup input](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.05.21.png)
+
 **oops! not a valid email**
+
 ![Example FormGroup error](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.05.56.png)
+
 **All systems go!**
+
 ![Example FormGroup success](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.07.23.png)
 
 **MyFormGroup class**
