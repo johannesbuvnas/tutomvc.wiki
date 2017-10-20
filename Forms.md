@@ -153,3 +153,26 @@ Array
     [my_form_group[email][email_tld]] => com
 )
 ```
+
+**Manipulate the data**
+
+```php
+$formGroup->findFormElementByName( "text" )->setValue( "Changed to my own fancy text" );
+$formGroup->getValue();
+```
+
+```
+Array
+(
+    [text] => Changed to my own fancy text
+    [email] => Array
+        (
+            [email_name] => testing
+            [@] => 
+            [email_domain] => gmail
+            [.] => 
+            [email_tld] => com
+        )
+
+)
+```
