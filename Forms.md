@@ -9,7 +9,7 @@ You can parse the `$_POST` and then validate, manipulate or render it again with
 ![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
 
 ```html
- <form method="POST">
+<form method="POST">
     <?php
         $formGroup = new MyFormGroup();
         echo $formGroup->getElement();
@@ -82,4 +82,29 @@ This class contains all data manipulation, validation and HTML.
 			return TRUE;
 		}
 	}
+```
+
+**What if we press submit?**
+
+We can validate the data when we press submit. If it's valid or invalid we need to notify the user.
+
+So we change our code a bit:
+
+```html
+<form method="POST">
+    <?php
+        $formGroup = new MyFormGroup();
+        if ( !empty( $_POST ) )
+        {
+            $formGroup->parse( $_POST );
+            $formGroup->validate();
+            if ( !$formGroup->hasError() )
+            {
+                echo '<div class="alert alert-success" role="alert">Everything is OK!</div>';
+            }
+        }
+        echo $formGroup->getElement();
+    ?>
+    <button class="btn btn-primary" type="submit">Submit</button>
+</form>
 ```
