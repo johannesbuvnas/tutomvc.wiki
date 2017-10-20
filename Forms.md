@@ -109,6 +109,27 @@ Following code will output a fully functional little form.
 
 **What more can we do with the data?**
 
+**Value map**
+
+```php
+$formGroup->getValueMapAt();
+```
+
+```
+Array
+(
+    [text] => my_form_group[text]
+    [email] => Array
+        (
+            [email_name] => my_form_group[email][email_name]
+            [@] => my_form_group[email][@]
+            [email_domain] => my_form_group[email][email_domain]
+            [.] => my_form_group[email][.]
+            [email_tld] => my_form_group[email][email_tld]
+        )
+)
+```
+
 **Flat value map**
 
 ```php
