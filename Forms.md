@@ -92,6 +92,8 @@ So we change our code a bit:
 
 ```html
 <form method="POST">
+```
+```php
     <?php
         $formGroup = new MyFormGroup();
         if ( !empty( $_POST ) )
@@ -105,6 +107,8 @@ So we change our code a bit:
         }
         echo $formGroup->getElement();
     ?>
+```
+```html
     <button class="btn btn-primary" type="submit">Submit</button>
 </form>
 ```
