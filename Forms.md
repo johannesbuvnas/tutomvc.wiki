@@ -107,31 +107,22 @@ Following code will output a fully functional little form.
 	}
 ```
 
-**What if we press submit?**
+**What more can we do with the data?**
 
-We can validate the data when we press submit. If it's valid or invalid we need to notify the user.
-
-So we change our code a bit:
-
-```html
-<form method="POST">
-```
 ```php
-    <?php
-        $formGroup = new MyFormGroup();
-        if ( !empty( $_POST ) )
-        {
-            $formGroup->parse( $_POST );
-            $formGroup->validate();
-            if ( !$formGroup->hasError() )
-            {
-                echo '<div class="alert alert-success" role="alert">Everything is OK!</div>';
-            }
-        }
-        echo $formGroup->getElement();
-    ?>
+$formGroup->getFlatValue();
 ```
-```html
-    <button class="btn btn-primary" type="submit">Submit</button>
-</form>
+
+Outputs:
+
+```
+Array
+(
+    [my_form_group[text]] => OK! Here is something fancy for you
+    [my_form_group[email][email_name]] => test
+    [my_form_group[email][@]] => 
+    [my_form_group[email][email_domain]] => gmail
+    [my_form_group[email][.]] => 
+    [my_form_group[email][email_tld]] => com
+)
 ```
