@@ -5,7 +5,8 @@ This library started because I wanted a easier way to handle `<form></form>` and
 You can parse the `$_POST` and then validate, manipulate or render it again with or without error messages.
 
 ### Example
-```
+
+```html
  <form method="POST">
     <?php
         $formGroup = new MyFormGroup();
