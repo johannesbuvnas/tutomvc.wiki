@@ -5,6 +5,16 @@ This library started because I wanted a easier way to handle `<form></form>` and
 You can parse the `$_POST` and then validate, manipulate or render it again with or without error messages.
 
 ### Example
+```
+ <form method="POST">
+    <?php
+        $formGroup = new MyFormGroup();
+        echo $formGroup->getElement();
+    ?>
+    <button class="btn btn-primary" type="submit">Submit</button>
+</form>
+```
+
 ![Example FormGroup](http://tutomvc.com/wp-content/uploads/2017/10/Screen-Shot-2017-10-20-at-14.10.05.png)
 
 Here is an example of creating the above small example.
@@ -66,16 +76,4 @@ use tutomvc\core\form\groups\FormGroup;
 			return TRUE;
 		}
 	}
-```
-
-Now we can simply
-
-```
- <form method="POST">
-    <?php
-        $formGroup = new MyFormGroup();
-        echo $formGroup->getElement();
-    ?>
-    <button class="btn btn-primary" type="submit">Submit</button>
-</form>
 ```
