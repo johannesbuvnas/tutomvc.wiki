@@ -117,7 +117,7 @@ Following code will output a fully functional little form.
 $formGroup->getFlatValue();
 ```
 
-Returns a non-nested map where the key equals the element name and the corresponding value. This data is supereasy to loop and insert into a metadata MySQL table.
+Returns a non-nested map where the key equals the input's name-attribute (element name) and the corresponding value. This data is supereasy to loop and insert into a metadata MySQL table.
 
 ```
 Array
