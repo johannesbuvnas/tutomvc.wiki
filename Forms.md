@@ -23,7 +23,7 @@ Following code will output a fully functional little form.
             }
         }
 
-        echo $formGroup->getElement();
+       $formGroup->output();
     ?>
     <button class="btn btn-primary" type="submit">Submit</button>
 </form>
